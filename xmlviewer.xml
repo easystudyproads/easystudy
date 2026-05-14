@@ -1,0 +1,88 @@
+<yml_catalog date="2026-05-12 00:00">
+    <shop>
+        <name>Фид ИзиСтади</name>
+        <company>ИзиСтади</company>
+        <url>https://easystudy.pro/?utm_source=habr_courses&amp;utm_medium=cpc&amp;utm_campaign=glavnaya</url>
+
+        <currencies>
+            <currency id="RUB" rate="1"/>
+        </currencies>
+
+        <offers>
+            <offer id="1" available="true">
+                <name>Изи Веб-дизайнер. Тариф Basic-самостоятельно</name>
+                <url>https://easystudy.pro/courses/easy-web-designer?utm_source=habr_courses&amp;utm_medium=cpc&amp;utm_campaign=basic</url>
+                <picture>https://static.tildacdn.com/tild6564-3637-4430-a234-303434316432/EasyStudy_habr_banne.png</picture>
+                <price>57504</price>
+                <oldprice>143760</oldprice>
+                <currencyId>RUB</currencyId>
+                <specialization>Дизайн и контент</specialization>
+                <param name="Дата начала">По факту набора потока</param>
+                <duration unit="month">2</duration>
+                <skills>
+                    <skill id="1">Figma</skill>
+                    <skill id="2">Tilda</skill>
+                    <skill id="5">Веб-дизайн</skill>
+                    <skill id="6">UX/UI дизайн</skill>
+                    <skill id="8">Типографика</skill>
+                    <skill id="9">Айдентика</skill>
+                    <skill id="12">Дизайн логотипов</skill>
+                    <skill id="14">Дизайн баннеров</skill>
+                    <skill id="18">Презентации</skill>
+                    <skill id="20">Инфографика</skill>
+                    <skill id="21">Лендинги</skill>
+                    <skill id="23">Адаптивный дизайн</skill>
+                    <skill id="24">Верстка лендингов</skill>
+                    <skill id="26">Дизайн групп Вконтакте</skill>
+                    <skill id="31">Интерактивный дизайн</skill>
+                    <skill id="40">Разработка фирменного стиля</skill>
+                    <skill id="41">Создание баннеров</skill>
+                    <skill id="42">Создание визиток</skill>
+                    <skill id="43">Создание визуальных эффектов</skill>
+                    <skill id="48">Дизайнер интерфейсов</skill>
+                    <skill id="49">Дизайн карточек для маркетплейсов</skill>
+                    <skill id="51">UX-исследования</skill>
+                    <skill id="52">Дизайн-концепция</skill>
+                    <skill id="53">Композиция</skill>
+                    <skill id="54">Дизайн презентаций</skill>
+                </skills>
+                <description>Освойте веб-дизайн и работу с ИИ. На курсе вы научитесь создавать современные сайты и интерфейсы, соберёте сильное портфолио и сможете выйти на доход от 50 000 руб. при активной работе с заказами.</description>
+                <param name="Оплата в рассрочку">Да</param>
+                <param name="Период рассрочки">12</param>
+                <param name="Ежемесячный платеж">5989</param>
+                <param name="Формат занятий">online</param>
+                <target>Освоить с нуля</target>
+                <param name="Выдаётся сертификат">Да</param>
+                <param name="Помощь с трудоустройством">Нет</param>
+            </offer>
+
+            <offer id="4" available="true">
+                <name>Бесплатный курс по дизайну с нуля + навыки работы с ИИ</name>
+                <url>https://easystudy.pro/courses/free/webdesign?utm_source=habr_courses&amp;utm_medium=cpc&amp;utm_campaign=free</url>
+                <picture>https://static.tildacdn.com/tild3266-3365-4239-b731-303339356664/EasyStudy_habr_banne.png</picture>
+                <price>0</price>
+                <oldprice>0</oldprice>
+                <currencyId>RUB</currencyId>
+                <specialization>Дизайн и контент</specialization>
+                <param name="Дата начала">В любой момент</param>
+                <duration unit="day">3</duration>
+                <skills>
+                    <skill id="2">Tilda</skill>
+                    <skill id="5">Веб-дизайн</skill>
+                    <skill id="6">UX/UI дизайн</skill>
+                    <skill id="20">Инфографика</skill>
+                    <skill id="21">Лендинги</skill>
+                    <skill id="23">Адаптивный дизайн</skill>
+                    <skill id="24">Верстка лендингов</skill>
+                    <skill id="49">Дизайн карточек для маркетплейсов</skill>
+                </skills>
+                <description>Освойте веб-дизайн и работу с ИИ. На курсе вы научитесь создавать современные сайты и интерфейсы, соберёте сильное портфолио и сможете выйти на доход от 50 000 руб. при активной работе с заказами.</description>
+                <param name="Оплата в рассрочку">Нет</param>
+                <param name="Формат занятий">online</param>
+                <target>Освоить с нуля</target>
+                <param name="Выдаётся сертификат">Да</param>
+                <param name="Помощь с трудоустройством">Нет</param>
+            </offer>
+        </offers>
+    </shop>
+</yml_catalog>
