@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>XML Viewer</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/xml.min.js"></script>
+
+<style>
+body {
+    background: #0d1117;
+    color: white;
+    padding: 20px;
+    font-family: monospace;
+}
+pre {
+    white-space: pre-wrap;
+}
+</style>
+</head>
+<body>
+
+<pre><code class="language-xml" id="code"></code></pre>
+
+<script>
+fetch('xmlviewer.xml')
+.then(response => response.text())
+.then(data => {
+    document.getElementById('code').textContent = data;
+    hljs.highlightAll();
+});
+</script>
+
+</body>
+</html>
